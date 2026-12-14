@@ -1,0 +1,9 @@
+{
+  "loss": {
+    "field_weight": 1.0,
+    "gradient_weight": 0.05,
+    "gs_weight": 1.0,
+    "gs_mode": "equation",
+    "gs_scale": 1.0
+  }
+}

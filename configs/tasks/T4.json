@@ -1,0 +1,28 @@
+{
+  "task": "T4",
+  "phase": "source",
+  "model": "FNO",
+  "prepared": "/data/tokareconbench/common-data/PREPARED.json",
+  "normalizer": "/data/tokareconbench/common-normalizers/T4.json",
+  "output": "/data/tokareconbench/runs/T4/FNO-seed1101",
+  "seed": 1101,
+  "batch_size": 32,
+  "microbatch_size": 8,
+  "updates": 20000,
+  "selection": "source_validation_min",
+  "device": "cuda:0",
+  "prepare": {
+    "bundle": "/data/tokareconbench/native-bundle.json",
+    "domains": [
+      "MAST"
+    ],
+    "real": {
+      "root": "/data/tokareconbench/raw/EXL-REAL-V58.6",
+      "release": "V58.6",
+      "inventory": "/data/benchmark/private/v586_inventory.json",
+      "mapping": "/data/benchmark/private/exl_common_mapping.json",
+      "geometry": "/data/benchmark/private/exl_v586_geometry.json"
+    }
+  },
+  "reference_field_t": 1.0
+}

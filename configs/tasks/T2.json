@@ -1,0 +1,20 @@
+{
+  "task": "T2",
+  "phase": "train",
+  "model": "FNO",
+  "prepared": "/data/tokareconbench/common-data/PREPARED.json",
+  "normalizer": "/data/tokareconbench/common-normalizers/T2.json",
+  "output": "/data/tokareconbench/runs/T2/FNO-seed1101",
+  "seed": 1101,
+  "batch_size": 32,
+  "microbatch_size": 8,
+  "updates": 2000,
+  "selection": "last",
+  "device": "cuda:0",
+  "prepare": {
+    "bundle": "/data/tokareconbench/native-bundle.json",
+    "domains": [
+      "SIM"
+    ]
+  }
+}

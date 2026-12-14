@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokareconbench"
+version = "1.0.0"
+description = "TokaReconBench: transferable tokamak equilibrium reconstruction"
+requires-python = ">=3.10,<3.13"
+dependencies = ["numpy==1.26.4"]
+
+[project.optional-dependencies]
+train = [
+  "torch==2.9.1", "numpy==1.26.4", "scipy==1.11.4",
+  "scikit-learn==1.7.2", "pyarrow==22.0.0", "h5py==3.15.1",
+  "contourpy==1.3.2", "einops==0.8.1", "neuraloperator==2.0.0", "tqdm==4.67.1", "matplotlib==3.10.9",
+]
+download = [
+  "huggingface-hub==1.29.0",
+  "modelscope==1.39.1",
+  "modelscope-hub==0.4.0",
+]
+validate = [
+  "h5py>=3.10",
+  "pyarrow>=15",
+]
+test = [
+  "pytest>=8",
+  "numcodecs==0.12.1",
+]
+
+[project.scripts]
+tokareconbench = "tokareconbench.common.cli:entrypoint"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

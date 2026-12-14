@@ -1,0 +1,15 @@
+{
+  "task": "T2",
+  "code": "/workspace/TokaReconBench",
+  "prepared": "/data/prepared/PREPARED.json",
+  "normalizer": "/data/loss-matrix/normalizer-T2.json",
+  "output": "/data/loss-matrix/T2",
+  "gpus": [0],
+  "physics_sources": {
+    "SIM": {
+      "kind": "exl_hdf5",
+      "root": "/data/raw"
+    }
+  },
+  "loss_names": ["default", "probe", "gs", "full"]
+}

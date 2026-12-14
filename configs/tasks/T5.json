@@ -1,0 +1,22 @@
+{
+  "task": "T5",
+  "phase": "source",
+  "model": "FNO",
+  "prepared": "/data/tokareconbench/common-data/PREPARED.json",
+  "normalizer": "/data/tokareconbench/common-normalizers/T5.json",
+  "output": "/data/tokareconbench/runs/T5/FNO-seed1101",
+  "seed": 1101,
+  "batch_size": 32,
+  "microbatch_size": 8,
+  "updates": 20000,
+  "selection": "source_validation_min",
+  "device": "cuda:0",
+  "prepare": {
+    "bundle": "/data/tokareconbench/native-bundle.json",
+    "domains": [
+      "ITER",
+      "SIM"
+    ]
+  },
+  "reference_field_t": 1.0
+}

@@ -1,0 +1,27 @@
+{
+  "task": "T3",
+  "phase": "train",
+  "model": "FNO",
+  "prepared": "/data/tokareconbench/common-data/PREPARED.json",
+  "normalizer": "/data/tokareconbench/common-normalizers/T3.json",
+  "output": "/data/tokareconbench/runs/T3/FNO-seed1101",
+  "seed": 1101,
+  "batch_size": 32,
+  "microbatch_size": 8,
+  "updates": 2000,
+  "selection": "last",
+  "device": "cuda:0",
+  "prepare": {
+    "bundle": "/data/tokareconbench/native-bundle.json",
+    "domains": [
+      "SIM"
+    ],
+    "real": {
+      "root": "/data/tokareconbench/raw/EXL-REAL-V58.6",
+      "release": "V58.6",
+      "inventory": "/data/benchmark/private/v586_inventory.json",
+      "mapping": "/data/benchmark/private/exl_common_mapping.json",
+      "geometry": "/data/benchmark/private/exl_v586_geometry.json"
+    }
+  }
+}

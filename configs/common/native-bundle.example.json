@@ -1,0 +1,24 @@
+{
+  "data": {
+    "ITER": {
+      "raw_root": "/data/benchmark/raw/iterlike/snapshot",
+      "split_reference": "/data/benchmark/manifests/iter/REF_SPLIT_MANIFEST.json",
+      "mapping_reference": "/data/benchmark/manifests/iter/iter-source-physics-mapping.json"
+    },
+    "SIM": {
+      "manifest_reference": "/data/benchmark/manifests/sim/MANIFEST.json",
+      "database_path": "/data/benchmark/manifests/sim/FRAMES.sqlite",
+      "object_paths_reference": "/data/benchmark/manifests/sim/object-paths.json",
+      "mapping": "/data/benchmark/private/exl_common_mapping.json",
+      "geometry": "/data/benchmark/private/exl_v586_geometry.json"
+    },
+    "MAST": {
+      "manifest_reference": "/data/benchmark/manifests/mast/MANIFEST.json",
+      "database_path": "/data/benchmark/manifests/mast/RECORDS.sqlite",
+      "cache_reference": "/data/benchmark/native-cache/mast/MANIFEST.json",
+      "cache_root": "/data/benchmark/native-cache/mast",
+      "raw_root": "/data/benchmark/raw/mast/snapshot",
+      "raw_binding_reference": "/data/benchmark/manifests/mast/RAW_BINDING.json"
+    }
+  }
+}

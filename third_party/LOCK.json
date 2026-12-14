@@ -1,0 +1,46 @@
+[
+  {
+    "name": "SetONet",
+    "repository": "https://github.com/st-ep/SetONet.git",
+    "commit": "de488970005e501ce7e1a3a6ebbdbd6a9078f75e",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "c5eb4a45a0f5fd93c3130304dfc6357ec5db6c30a96f2579bbd3c4e5b59e41e1"
+      },
+      {
+        "path": "Models/SetONet.py",
+        "sha256": "4386af6aba6a63fd68a13e493ed89fba689976bffdf3a93c072fcb353385e70b",
+        "upstream_sha256": "e039341cd9f50529ba4b8f9b97f5f13a72956a437df4b752917f12391c6f2026",
+        "normalization": "ASCII-only comment normalization; executable tokens unchanged"
+      },
+      {
+        "path": "Models/utils/helper_utils.py",
+        "sha256": "e820567f39d043751889819d6e18b2ad64b905993ecc7cf26850611f66c4fe61"
+      }
+    ]
+  },
+  {
+    "name": "planet-equil",
+    "repository": "https://github.com/matteobonotto/planet-equil.git",
+    "commit": "97674411f12b67aca2f381179cfe5ea7062f28e9",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "a406579cd136771c705c521db86ca7d60a6f3de7c9b5460e6193a2df27861bde"
+      },
+      {
+        "path": "planetequil/config.py",
+        "sha256": "0760b2517444136018e52b645f2da0a821a15becbfcb318b1df51f8ab5c2886e"
+      },
+      {
+        "path": "planetequil/models/planet.py",
+        "sha256": "c2c1fb06b44c54a5ca77a420dbc3cef808b546a176e244a0d472b352b63f5bb2"
+      },
+      {
+        "path": "planetequil/models/layers.py",
+        "sha256": "ee8f25ae0737e8c81ef5ca0cfc49f5db5b383e6758451743620ceb1e223a77f1"
+      }
+    ]
+  }
+]

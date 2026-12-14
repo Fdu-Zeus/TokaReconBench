@@ -1,0 +1,18 @@
+{
+  "task": "T4",
+  "phase": "target",
+  "model": "FNO",
+  "prepared": "/data/tokareconbench/common-data/PREPARED.json",
+  "normalizer": "/data/tokareconbench/common-normalizers/T4.json",
+  "output": "/data/tokareconbench/runs/T4/FNO-Full-transfer-seed1101-draw4101",
+  "seed": 1101,
+  "batch_size": 32,
+  "microbatch_size": 8,
+  "updates": 2000,
+  "selection": "last",
+  "device": "cuda:0",
+  "arm": "transfer",
+  "budget": "Full",
+  "draw": 4101,
+  "parent": "/data/tokareconbench/runs/T4/FNO-seed1101/best.pt"
+}
